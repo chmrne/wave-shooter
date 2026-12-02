@@ -3109,8 +3109,8 @@ class FPSGame(ShowBase):
         url = paypal_url(PAYPAL_ME_USER, amount)
         if url is None:
             self.sfx.play("deny", 0.8)
-            self.donate_status.setText("Donations are not set up yet.\n"
-                                       "Open the game file and set PAYPAL_ME_USER to your PayPal.me name.")
+            self.donate_status.setText("Donations through my itch.io page.\n"
+                                       "You can still support the game by sharing it with friends!")
             return
         try:
             opened = webbrowser.open(url)
